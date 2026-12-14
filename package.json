@@ -1,0 +1,13 @@
+{
+  "name": "roblox-hub-render",
+  "version": "1.0.0",
+  "description": "Standalone Node.js server and dashboard for Roblox script hub",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
